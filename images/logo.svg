@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" width="200" height="40">
+  <defs>
+    <style>
+      .logo-text { font-family: 'Outfit', 'Trebuchet MS', sans-serif; }
+    </style>
+  </defs>
+  <!-- Orange accent dot -->
+  <circle cx="8" cy="20" r="5" fill="#F7931A"/>
+  <!-- "Best" in white -->
+  <text x="20" y="27" class="logo-text" font-size="20" font-weight="700" fill="#E8ECF4" letter-spacing="-0.5">Best</text>
+  <!-- "BTC" in orange -->
+  <text x="67" y="27" class="logo-text" font-size="20" font-weight="700" fill="#F7931A" letter-spacing="-0.5">BTC</text>
+  <!-- ".ng" in muted -->
+  <text x="108" y="27" class="logo-text" font-size="20" font-weight="400" fill="#6B7590" letter-spacing="-0.5">.ng</text>
+</svg>
