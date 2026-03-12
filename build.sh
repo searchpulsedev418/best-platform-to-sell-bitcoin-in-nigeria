@@ -61,6 +61,7 @@ build_page() {
     printf '<title>%s</title>\n' "$TITLE"
     printf '<meta name="description" content="%s">\n' "$DESC"
     printf '<link rel="canonical" href="%s">\n' "$CANONICAL"
+    printf '<link rel="icon" type="image/svg+xml" href="%simages/favicon.svg">\n' "$BASE"
     printf '<meta property="og:type" content="article">\n'
     printf '<meta property="og:title" content="%s">\n' "$TITLE"
     printf '<meta property="og:description" content="%s">\n' "$DESC"
